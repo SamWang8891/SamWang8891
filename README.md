@@ -14,7 +14,6 @@
 ## 🚀 What I'm Working On
 | Status | Project | Description |
 |:------:|---------|-------------|
-| 🛠️ | [tigerduck-app](https://github.com/tigerduck-app/tigerduck-app) | A convienet app for students in NTUST, on Apple devices. |
 | 🛠️ | [tigerduck-app-android](https://github.com/tigerduck-app/tigerduck-app-android) | Android version of tigherduck-app. |
 
 <br>
@@ -72,7 +71,7 @@
 
 <br>
 
-> 🎵 *Darkness will fade away, Light will guide your way*  
+> 🎵 *Darkness will fade away, light will guide your way*  
 > *Hope has descended and you are not alone*  
 >
 > — **IRyS** · [Caesura of Despair](https://www.youtube.com/watch?v=vBNI979XyoE)
